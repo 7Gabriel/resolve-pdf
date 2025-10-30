@@ -170,7 +170,7 @@ public class EmailService {
                 orcamento.getDataExpiracao() != null ?
                         orcamento.getDataExpiracao().toString() : "N/A",
                 orcamento.getSubtotal() != null ? orcamento.getSubtotal().toString() : "0,00",
-                orcamento.getValorEstudado() != null ? orcamento.getValorEstudado().toString() : "0,00",
+                orcamento.getValorAtualizado() != null ? orcamento.getValorAtualizado().toString() : "0,00",
                 orcamento.getEntrada() != null ? orcamento.getEntrada().toString() : "0,00"
         );
     }

@@ -22,6 +22,7 @@ public class Orcamento {
     private String marcaModelo;
     private String ano;
     private LocalDate dataExpiracao;
+    private LocalDate dataVistoria;
 
     // Descrição do reparo
     private String descricaoReparo;
@@ -41,8 +42,8 @@ public class Orcamento {
 
     // Valores
     private BigDecimal subtotal;
-    private BigDecimal valorEstudado;
-    private BigDecimal valorVistoria;
+    private BigDecimal valorAtualizado;
+    private BigDecimal valorEntrada;
     private BigDecimal entrada;
 
     /**
